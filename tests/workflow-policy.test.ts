@@ -29,8 +29,10 @@ describe("repository workflow policy", () => {
 
   it("publishes immutable artifacts from the protected production job", () => {
     expect(cdWorkflow).toContain("environment: production");
-    expect(cdWorkflow).toContain("NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}");
-    expect(cdWorkflow).toContain('registry-url: "https://registry.npmjs.org"');
+    expect(cdWorkflow).toContain("Publish package through npm OIDC");
+    expect(cdWorkflow).not.toMatch(/NPM_TOKEN|NPM_BOOTSTRAP_TOKEN|NODE_AUTH_TOKEN/u);
+    expect(cdWorkflow).not.toContain("registry-url:");
+    expect(cdWorkflow).toContain("GitHub OIDC is unavailable; refusing npm publication.");
     expect(cdWorkflow).toContain("--ignore-scripts");
     expect(cdWorkflow).toContain("--provenance");
     expect(cdWorkflow).toContain("Verify immutable publication bundle");
