@@ -72,3 +72,7 @@ npm run pack:check
 ```
 
 Tracked implementation: [Plasius-LTD/learning-paddle-pulse#1](https://github.com/Plasius-LTD/learning-paddle-pulse/issues/1).
+
+## Package releases
+
+Releases use npm Trusted Publishing from this repository's main `cd.yml` workflow and GitHub `production` environment. No stored npm publishing token or local publication is supported. The pipeline preserves package-specific builds and publishes the verified archive with provenance. See the [release design](docs/design/tokenless-npm-publication.md) and [ADR-0002](docs/adrs/adr-0002-tokenless-npm-publication.md) for verification and recovery.
