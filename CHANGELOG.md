@@ -4,6 +4,20 @@ All notable changes to this package are documented here.
 
 ## Unreleased
 
+- **Added**
+  - (placeholder)
+
+- **Changed**
+  - (placeholder)
+
+- **Fixed**
+  - (placeholder)
+
+- **Security**
+  - (placeholder)
+
+## [0.1.9] - 2026-12-06
+
 - Refresh npm dependency lockfile to current supported stable versions (weekly maintenance, 2026-12-06). Refresh published Plasius package baselines after upstream releases.
 
 - **Added**
@@ -160,3 +174,4 @@ All notable changes to this package are documented here.
 [0.1.6]: https://github.com/Plasius-LTD/learning-paddle-pulse/releases/tag/v0.1.6
 [0.1.7]: https://github.com/Plasius-LTD/learning-paddle-pulse/releases/tag/v0.1.7
 [0.1.8]: https://github.com/Plasius-LTD/learning-paddle-pulse/releases/tag/v0.1.8
+[0.1.9]: https://github.com/Plasius-LTD/learning-paddle-pulse/releases/tag/v0.1.9
